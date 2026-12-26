@@ -506,7 +506,7 @@ fn build_manifest(
 
 fn readme_txt(name: &str) -> String {
     format!(
-        "This is a WAKARU project export.\n\nProject: {name}\n\nTo restore it, open WAKARU and use\nSettings -> Project management -> Import (ZIP).\n\nhttps://studio-rizi.pages.dev/projects/wakaru/\n"
+        "This is a WAKARU project export.\n\nProject: {name}\n\nTo restore it, open WAKARU and use\nSettings -> Project management -> Import (ZIP).\n\nhttps://yukiorita.pages.dev/projects/wakaru/\n"
     )
 }
 

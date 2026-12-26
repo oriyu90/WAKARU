@@ -7,7 +7,7 @@ import styles from "./About.module.css";
 
 const OFFICIAL_X = "https://x.com/InovateofRIZI";
 const COMMUNITY_DISCORD = "https://discord.gg/x7KXhNTD8M";
-const SITE = "https://studio-rizi.pages.dev/projects/wakaru/";
+const SITE = "https://yukiorita.pages.dev/projects/wakaru/";
 
 const THIRD_PARTY: [string, string][] = [
   ["Tauri", "MIT / Apache-2.0"],

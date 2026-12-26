@@ -24,7 +24,7 @@ WAKARU for Windows — 初回起動の手引き / First-launch guide
 5. 設定・資料は %AppData%\com.yukiorita.wakaru に保存されます。
    ポータブル版の削除はフォルダごと削除するだけです。
 6. 不具合報告・質問: https://discord.gg/x7KXhNTD8M
-   開発者: Yuki_Orita (https://studio-rizi.pages.dev/)
+   開発者: Yuki_Orita (https://yukiorita.pages.dev/)
 
 [English]
 
@@ -46,4 +46,4 @@ WAKARU for Windows — 初回起動の手引き / First-launch guide
 5. Settings and documents live in %AppData%\com.yukiorita.wakaru.
    Portable removal is just deleting the folder.
 6. Bug reports / questions: https://discord.gg/x7KXhNTD8M
-   Developer: Yuki_Orita (https://studio-rizi.pages.dev/)
+   Developer: Yuki_Orita (https://yukiorita.pages.dev/)
